@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOLÉA — Your routine, beautifully simple</title>
+<meta name="description" content="NOLÉA brings simple, personalized skincare, haircare and self-care routines to one calm place. Start free.">
+<meta property="og:title" content="NOLÉA — Your routine, beautifully simple">
+<meta property="og:description" content="Personalized skincare, haircare and self-care routines. Free to start, Premium coming soon.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#D8A7A7;--cream:#FAF5EE;--beige:#E9DCCB;--rose:#B76E79;--cocoa:#4A3B3B;--card:#FFFBF6;--line:rgba(74,59,59,.14);--bt:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:#2b2323;--beige:#3a2f2f;--cocoa:#f4e9e2;--card:#352b2b;--pink:#8f6168;--rose:#d98f9a;--line:rgba(244,233,226,.16);--bt:#2b2323;color-scheme:dark}}
+:root[data-theme="dark"]{--cream:#2b2323;--beige:#3a2f2f;--cocoa:#f4e9e2;--card:#352b2b;--pink:#8f6168;--rose:#d98f9a;--line:rgba(244,233,226,.16);--bt:#2b2323;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--cocoa);font:400 17px/1.65 "DM Sans",system-ui,sans-serif;padding-bottom:78px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--cream);z-index:10}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,8vw,4.6rem)}h2{font-size:clamp(2rem,5vw,2.9rem)}h3{font-size:1.45rem}
+p{margin:0 0 1em;max-width:62ch}a{color:var(--rose)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}.sec{padding:48px 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--cream) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font:600 1.7rem "Cormorant Garamond",serif;letter-spacing:.14em;text-decoration:none;color:var(--cocoa);margin-right:auto}
+nav.top{display:none;gap:20px}nav.top a{text-decoration:none;color:var(--cocoa);font-size:.95rem}nav.top a.on{color:var(--rose);font-weight:500}
+nav.top.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--cream);padding:16px 20px;border-bottom:1px solid var(--line)}
+.btn{display:inline-block;border:0;border-radius:999px;background:var(--rose);color:var(--bt);padding:12px 24px;font:500 1rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.alt{background:transparent;color:var(--rose);box-shadow:inset 0 0 0 1.5px var(--rose)}
+#burger{background:none;border:0;font-size:1.6rem;color:var(--cocoa);cursor:pointer}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.hero{display:grid;gap:32px;align-items:center;padding:40px 20px 56px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border-radius:24px;padding:26px;box-shadow:0 10px 30px -14px rgba(74,59,59,.25)}
+.card.lift{text-decoration:none;color:inherit;transition:transform .25s}.card.lift:hover{transform:translateY(-4px)}
+.card svg{color:var(--rose);margin-bottom:10px}
+.soft{background:linear-gradient(180deg,var(--cream),var(--beige))}
+.phone{width:250px;border-radius:38px;border:8px solid var(--cocoa);background:linear-gradient(170deg,var(--pink),var(--cream) 70%);padding:22px 14px 16px;min-height:430px;flex:none;margin:auto;position:relative;color:#4A3B3B;font-size:.85rem;line-height:1.45}
+.phone::before{content:"";position:absolute;top:8px;left:50%;width:60px;height:7px;margin-left:-30px;border-radius:9px;background:var(--cocoa)}
+.phone h4{font:600 1.35rem "Cormorant Garamond",serif;margin:12px 0 10px}
+.pcard{background:rgba(255,251,246,.92);border-radius:16px;padding:10px 12px;margin-bottom:8px}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px}.shots .phone{scroll-snap-align:center;margin:0}
+.bub{padding:9px 12px;border-radius:16px;margin-bottom:8px;max-width:88%}.me{background:#B76E79;color:#fff;margin-left:auto}.bot{background:rgba(255,251,246,.95)}
+ol.steps{padding-left:1.2em;margin:0}ol.steps li{padding:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{border:1.5px solid var(--rose);background:transparent;color:var(--cocoa);border-radius:999px;padding:7px 16px;font:inherit;font-size:.92rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--rose);color:var(--bt)}
+.pill{display:inline-block;border-radius:999px;background:var(--beige);padding:2px 12px;font-size:.82rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.price{font:600 2.6rem "Cormorant Garamond",serif}
+ul.tick{list-style:none;padding:0;margin:0 0 20px}ul.tick li{padding:5px 0 5px 26px;position:relative}ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--rose)}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+input,textarea{flex:1 1 220px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);color:var(--cocoa);padding:12px 16px;font:inherit}
+textarea{min-height:110px;flex-basis:100%}.msg{flex-basis:100%;margin:0;min-height:1.4em;font-size:.95rem}
+details{background:var(--card);border-radius:18px;padding:14px 20px;margin-bottom:10px}summary{cursor:pointer;font-weight:500}
+.note{font-size:.88rem;opacity:.8}
+.banner{border-radius:28px;background:linear-gradient(135deg,var(--pink),var(--beige));padding:40px 28px;text-align:center;color:#4A3B3B}.banner p{margin-inline:auto}
+footer{border-top:1px solid var(--line);padding:36px 0 24px;font-size:.95rem}footer .wrap{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer a{display:block;text-decoration:none;color:inherit;padding:3px 0}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:space-around;background:var(--card);border-top:1px solid var(--line);padding:8px 4px calc(8px + env(safe-area-inset-bottom,0px))}
+.tabs a{display:flex;flex-direction:column;align-items:center;font-size:.68rem;text-decoration:none;color:var(--cocoa);gap:2px}.tabs a.on{color:var(--rose)}
+#app{animation:in .6s ease}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){#app{animation:none}.btn,.card.lift{transition:none}}
+@media (min-width:820px){.hero{grid-template-columns:1.2fr .8fr}nav.top{display:flex}#burger,.tabs{display:none}body{padding-bottom:0}.sec{padding:64px 20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="#home">NOLÉA</a><nav class="top" id="nav" aria-label="Main"></nav><a class="btn" href="#pricing">Get started</a><button id="burger" aria-label="Open menu" aria-expanded="false">☰</button></div></header>
+<main id="app"></main>
+<footer><div class="wrap"><div><div class="logo">NOLÉA</div><p>Your routine, beautifully simple.</p></div><div id="fl"></div><div><strong>Stay in the loop</strong><form class="f" novalidate data-ok="Thank you. You’re on the list."><input type="email" name="e" placeholder="Your email" aria-label="Email" required><button class="btn">Subscribe</button><p class="msg" role="status"></p></form></div></div><div class="wrap note" style="margin-top:16px"><span>© 2026 NOLÉA · Privacy policy · Terms · Instagram · Pinterest</span></div></footer>
+<nav class="tabs" id="tabs" aria-label="App sections"></nav>
+<script>
+const I={skin:'<path d="M12 3c3 4 5 6.5 5 9.5a5 5 0 0 1-10 0C7 9.500 9 7 12 3z"/>',hair:'<path d="M5 20c0-8 3-14 7-14s7 6 7 14M9 20c0-5 1-9 3-9s3 4 3 9"/>',self:'<path d="M12 20s-7-4.500-7-10a4 4 0 0 1 7-2.500A4 4 0 0 1 19 10c0 5.500-7 10-7 10z"/>',prod:'<rect x="8" y="8" width="8" height="12" rx="2"/><path d="M10 8V4h4v4"/>',ai:'<path d="M4 6h16v10H10l-4 4v-4H4z"/>'};
+const ic=(k,s=26)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
+const F=[['skincare','skin','Skincare','Routines shaped around your skin type and concerns.'],['haircare','hair','Haircare','Wash-day and weekly care for every hair type.'],['self-care','self','Self-care','Small daily rituals that make you feel good.'],['my-products','prod','My Products','Keep your whole collection organized in one place.'],['assistant','ai','AI Beauty Assistant','Ask a question, get a simple, friendly answer.']];
+const N=[...F.map(f=>[f[0],f[2]]),['pricing','Pricing'],['about','About'],['contact','FAQ & Contact']];
+const T=['Home',...N.map(n=>n[1])];
+const form=(b,ok,x='')=>`<form class="f" novalidate data-ok="${ok}">${x}<input type="email" name="e" placeholder="Your email" aria-label="Email" required><button class="btn">${b}</button><p class="msg" role="status"></p></form>`;
+const sec=(h,b,c='')=>`<section class="wrap sec ${c}"><h2>${h}</h2>${b}</section>`;
+const head=(h,p,cta='Open the app')=>`<section class="wrap sec"><h1>${h}</h1><p>${p}</p><a class="btn" href="#pricing">${cta}</a></section>`;
+const steps=(a)=>`<ol class="steps">${a.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const routine=(t,a)=>`<div class="card"><h3>${t}</h3>${steps(a)}</div>`;
+const prod=(n,c,t)=>`<div class="card"><span class="pill">${c}</span><h3 style="margin-top:10px">${n}</h3><p class="note">${t}</p><button class="btn alt" data-add>Add to My Products</button></div>`;
+const tipcard=(a)=>`<div class="grid">${a.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>`;
+const phone=(h,b)=>`<div class="phone" role="img" aria-label="NOLÉA app screen: ${h}"><h4>${h}</h4>${b}</div>`;
+const home=()=>phone('Good morning',`<div class="pcard"><strong>Your morning routine</strong><br>Cleanse · Serum · SPF</div><div class="pcard">☑ Water <br>☐ Sunscreen <br>☐ Five calm minutes</div><div class="pcard">Today’s tip: apply serum on slightly damp skin.</div>`);
+const quiz=`<div class="chips" role="group" aria-label="Skin type">${['Dry','Oily','Combination','Sensitive'].map(x=>`<button class="chip" data-chip aria-pressed="false">${x}</button>`).join('')}</div><div class="chips" role="group" aria-label="Concerns">${['Dullness','Blemishes','Aging','Dehydration'].map(x=>`<button class="chip" data-chip aria-pressed="false">${x}</button>`).join('')}</div><p class="note">Choose what fits you. The app turns it into your routine.</p>`;
+const pages={
+home:()=>`<section class="wrap hero"><div><h1>Your routine, beautifully simple.</h1><p>NOLÉA brings your skincare, haircare and self-care together in one calm place, with guidance that fits you and never overwhelms.</p><div class="ctas"><a class="btn" href="#skincare">Start for free</a><a class="btn alt" href="#pricing">Join the Premium waitlist</a></div></div>${home()}</section>
+${sec('Made for people who want clarity','<p>NOLÉA is a beauty and self-care companion for anyone who wants trustworthy, personal guidance without the noise. Every skin tone, hair type and routine is welcome.</p>')}
+<section class="wrap sec"><div class="grid">${F.map(f=>`<a class="card lift" href="#${f[0]}">${ic(f[1])}<h3>${f[2]}</h3><p>${f[3]}</p></a>`).join('')}</div></section>
+<div class="soft">${sec('How it works',`<div class="grid">${[['Tell us about you','Share your skin, hair and goals in a few taps.'],['Get your routine','Receive simple, personalized steps for morning and evening.'],['Track and refine','Check things off, add products and adjust as you go.']].map((s,i)=>`<div class="card"><h3>${i+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('')}</div>`)}</div>
+${sec('Inside the app',`<div class="shots">${phone('Skincare',`<div class="pcard">Morning: cleanser, serum, SPF</div><div class="pcard">Evening: cleanser, treatment, cream</div>`)}${phone('My Products',`<div class="pcard">Hyaluronic serum <span class="pill">Running low</span></div><div class="pcard">Daily SPF <span class="pill">Favorite</span></div>`)}${phone('Assistant',`<div class="bub me">What order for my serums?</div><div class="bub bot">Thinnest first, then richer textures.</div>`)}</div>`)}
+${sec('Free to start, Premium when you want more',`<p>Your core routines are free. Premium adds unlimited products and deeper personalization.</p><a class="btn alt" href="#pricing">See Free vs Premium</a>`)}
+<div class="soft">${sec('Kind words (sample quotes)',`<div class="grid">${[['“Finally, a routine I can actually keep.”','Camille'],['“It feels like a calm friend, not a lecture.”','Inès'],['“I stopped buying duplicates. My shelf thanks you.”','Léa']].map(q=>`<div class="card"><p>${q[0]}</p><span class="note">${q[1]}</span></div>`).join('')}</div>`)}</div>
+<section class="wrap sec"><div class="banner"><h2>Begin your calmer routine</h2><p>Get tips and early news from NOLÉA.</p>${form('Join the list','Welcome to NOLÉA. Check your inbox soon.')}</div></section>`,
+skincare:()=>head('Skincare, made personal','Tell NOLÉA your skin type and concerns, and get a routine that stays simple and gentle.','Start your routine')+sec('Your skin, your concerns',quiz)+sec('Sample routines',`<div class="grid">${routine('Morning',['Gentle cleanser','Hydrating serum','Moisturizer','Sunscreen'])}${routine('Evening',['Cleanser','Treatment serum','Rich moisturizer'])}</div>`)+sec('Picked for you (examples)',`<div class="grid">${prod('Gentle gel cleanser','Cleanser','Soft on dry or sensitive skin.')}${prod('Hydrating serum','Serum','Water-light moisture for every day.')}${prod('Daily mineral SPF','Sunscreen','Sheer finish for every skin tone.')}</div>`)+sec('Ingredient basics',tipcard([['Hyaluronic acid','Draws water into the skin for a plump, hydrated look.'],['Niacinamide','Often used to even the look of skin tone.'],['Ceramides','Help support the skin’s natural barrier.']])),
+haircare:()=>head('Haircare for your hair type','Straight, wavy, curly or coily: choose your type and scalp needs, and get care that fits.','Start your routine')+sec('Your hair',`<div class="chips">${['Straight','Wavy','Curly','Coily'].map(x=>`<button class="chip" data-chip aria-pressed="false">${x}</button>`).join('')}</div>`)+sec('Sample routines',`<div class="grid">${routine('Wash day',['Detangle gently','Shampoo the scalp','Conditioner on lengths','Leave-in and air dry'])}${routine('Weekly care',['Hair mask or oil','Scalp massage','Protective style or silk wrap'])}</div>`)+sec('Tips and treatments',tipcard([['Masks','Once a week for softness and shine.'],['Oils','A few drops on the ends to seal moisture.'],['Heat protection','Always before styling with heat.'],['Scalp care','A gentle massage supports a comfortable scalp.']]))+sec('Picked for you (examples)',`<div class="grid">${prod('Moisture shampoo','Shampoo','Cleanses without stripping.')}${prod('Repair mask','Mask','Deep softness once a week.')}</div>`),
+'self-care':()=>head('Small rituals, big calm','Build gentle daily habits that help you feel like yourself.','Start your rituals')+sec('Routine templates',`<div class="grid">${routine('Morning ritual',['Water and stretch','Skincare','Set one intention'])}${routine('Evening wind-down',['Screens off','Warm shower','Cleanse and moisturize','Read or breathe'])}${routine('Weekly reset',['Face or hair mask','Tidy your products','Plan your week'])}</div>`)+sec('Habit tracker',`<div class="card">${['Water','Sleep','Sunscreen','Movement','Mindfulness'].map(h=>`<div class="row"><span>${h}</span><button class="chip" data-chip aria-pressed="false">Done</button></div>`).join('')}</div>`)+sec('Gentle ideas',tipcard([['Breathe','Take three slow breaths before you open your phone.'],['Hydrate','Keep a glass of water next to your bed.'],['Unplug','Ten quiet minutes, just for you.']])),
+'my-products':()=>head('Your whole collection, organized','Add what you own, see what each routine uses and know when it’s time to replace something.','Start your collection')+sec('A look inside',`<div style="display:grid;gap:24px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${phone('My Products',`<div class="chips" style="margin:0 0 8px">${['Skin','Hair','Body','Makeup'].map(x=>`<span class="pill">${x}</span>`).join('')}</div><div class="pcard">Hydrating serum ♥<br><small>Opened Oct 2026 · Expires Apr 2027</small></div><div class="pcard">Repair mask <span class="pill">Running low</span></div><div class="pcard">Daily SPF ♥<br><small>Opened Nov 2026</small></div>`)}${tipcard([['No more duplicates','See what you own before you buy.'],['Never miss an expiry','Get a reminder before products expire.'],['Know your routines','See which product belongs where.']])}</div>`),
+assistant:()=>head('Ask your AI Beauty Assistant','Quick, friendly answers about your routines, any time you wonder.','Try it free')+sec('A sample chat',`<div style="display:grid;gap:24px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${phone('Assistant',`<div class="bub me">What order should I apply my serums?</div><div class="bub bot">Start with the thinnest texture, then go thicker.</div><div class="bub me">Build me a simple evening routine.</div><div class="bub bot">Cleanser, one serum, moisturizer. Three steps.</div><div class="bub me">How often for a hair mask?</div><div class="bub bot">Once a week is a good start.</div>`)}<div><p>The assistant answers general beauty questions and helps you organize your routines.</p><p class="note">General guidance only, not medical advice. For skin or scalp concerns, talk to a professional.</p><p>Free: limited daily use. Premium: expanded conversations.</p></div></div>`),
+pricing:()=>head('Free to begin. Premium on the way.','Start with everything you need today. Premium is coming soon.','Start for free')+`<section class="wrap sec"><div class="grid"><div class="card"><h3>Free</h3><div class="price">€0</div><ul class="tick"><li>Core skincare, haircare and self-care routines</li><li>Basic tips</li><li>A limited product collection</li><li>Limited AI assistant use</li></ul><a class="btn" href="#skincare">Start for free</a></div><div class="card" style="background:var(--beige)"><h3>Premium <span class="pill">Coming soon</span></h3><div class="price">Soon</div><ul class="tick"><li>Unlimited product collection</li><li>Advanced personalization</li><li>Expanded AI assistant</li><li>Deeper tracking and insights</li><li>Early access to new features</li></ul>${form('Notify me','You’re on the waitlist. We’ll email you at launch.')}</div></div></section>`+sec('Pricing questions',`<details><summary>Is NOLÉA really free?</summary><p>Yes. The core routines are free, with no card needed.</p></details><details><summary>When does Premium launch?</summary><p>Soon. Join the waitlist and you’ll hear first.</p></details>`),
+about:()=>head('Our story','NOLÉA began with a simple idea: beauty routines should feel calm, not complicated.','Join NOLÉA')+sec('What we believe',tipcard([['Simplicity','A few good steps beat a crowded shelf.'],['Care','Looking after yourself is never vain.'],['Confidence','Feel at ease in your own skin.'],['Kindness','Every skin tone and hair type belongs here.']])),
+contact:()=>head('Questions and contact','Find quick answers below, or write to us.','Get started')+sec('FAQ',`${[['How does NOLÉA personalize routines?','You answer a few questions about your skin, hair and goals, and NOLÉA builds steps that fit.'],['Is it free?','Yes. The core features are free.'],['What is Premium?','An upcoming plan with unlimited products, deeper personalization and an expanded assistant.'],['Is my data private?','Your information stays yours. We only use it to personalize your routines.']].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}`)+sec('Write to us',`<form class="f" novalidate data-ok="Thank you. We’ll reply within a few days."><input name="n" placeholder="Your name" aria-label="Name" required><input type="email" name="e" placeholder="Your email" aria-label="Email" required><textarea name="m" placeholder="Your message" aria-label="Message" required></textarea><button class="btn">Send message</button><p class="msg" role="status"></p></form>`)};
+const app=document.getElementById('app'),nav=document.getElementById('nav');
+function route(){const h=(location.hash||'#home').slice(1);const k=pages[h]?h:'home';app.innerHTML=pages[k]();const i=N.findIndex(n=>n[0]===k);document.title='NOLÉA — '+(i<0?'Your routine, beautifully simple':N[i][1]);
+nav.innerHTML=N.map(n=>`<a href="#${n[0]}" class="${n[0]===k?'on':''}">${n[1]}</a>`).join('');nav.classList.remove('open');
+document.getElementById('tabs').innerHTML=F.map(f=>`<a href="#${f[0]}" class="${f[0]===k?'on':''}">${ic(f[1],22)}${f[2].replace('AI Beauty ','')}</a>`).join('');
+document.getElementById('fl').innerHTML=N.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join('');
+window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+document.getElementById('burger').onclick=e=>{const o=nav.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
+document.addEventListener('click',e=>{const c=e.target.closest('[data-chip]');if(c)c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');const a=e.target.closest('[data-add]');if(a){a.textContent='Added to My Products';a.disabled=true}});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=f.querySelector('.msg');
+for(const x of f.querySelectorAll('[required]')){const v=x.value.trim();if(!v||(x.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v))){m.textContent=x.type==='email'?'Enter a valid email address, like name@example.com.':'Fill in every field to continue.';x.focus();return}}
+m.textContent=f.dataset.ok;f.reset()});
+</script>
+</body>
+</html>
